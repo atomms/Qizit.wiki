@@ -1,1 +1,3 @@
 Planning the app and its environment, designing mockups...
+![](https://25d63383e693452e209a6c4168082bc8d8268577.googledrive.com/host/0B4lyhHSkfGLRLXlSb0pUdUhVRGM/53f972e3717a1_thumb.jpg)
+![](https://25d63383e693452e209a6c4168082bc8d8268577.googledrive.com/host/0B4lyhHSkfGLRLXlSb0pUdUhVRGM/53f972e7153c8_thumb.jpg)
