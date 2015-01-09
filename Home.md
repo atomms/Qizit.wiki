@@ -2,7 +2,7 @@
 
 # Welcome to the Qizit wiki!
 
-* [Sprint 1](https://github.com/atomms/Qizit/wiki/Sprint-1)
+* [Sprint 1 > 14 Enero](https://github.com/atomms/Qizit/wiki/Sprint-1)
 * Sprint 2 > ...
 * Sprint 3
 * Sprint 4
